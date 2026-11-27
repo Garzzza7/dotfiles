@@ -462,8 +462,8 @@
  ;; If there is more than one, they won't work right.
  '(package-selected-packages
    '(cmake-mode consult embark evil general hl-todo magit marginalia
-                orderless projectile rg typst-ts-mode vertico vterm
-                xclip)))
+                orderless projectile rg rust-mode typst-ts-mode
+                vertico vterm xclip)))
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.
