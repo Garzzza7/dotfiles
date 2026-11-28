@@ -102,13 +102,6 @@ else
     printf "${red}Omitting Kitty.\n${normal}"
 fi
 
-if is_installed lazygit; then
-    printf "${green}Lazygit found.\n${normal}"
-    cp $HOME/.config/lazygit/config.yml lazygit/config.yml
-else
-    printf "${red}Omitting Lazygit.\n${normal}"
-fi
-
 if [ -f $HOME/.aliases ]; then
     printf "${green}Aliases found.\n${normal}"
     cp -r $HOME/.aliases bash/aliases
