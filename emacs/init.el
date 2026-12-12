@@ -460,10 +460,13 @@
  ;; If you edit it by hand, you could mess it up, so be careful.
  ;; Your init file should contain only one such instance.
  ;; If there is more than one, they won't work right.
+ '(custom-safe-themes
+   '("cdb5582f50c5414068bfa638604d1801d95ba53aab4e811e7c12362165c3bf4c"
+     default))
  '(package-selected-packages
-   '(cmake-mode consult embark evil general hl-todo magit marginalia
-                orderless projectile rg rust-mode typst-ts-mode
-                vertico vterm xclip)))
+   '(cmake-mode consult dired-gitignore embark evil general hl-todo magit
+                marginalia orderless projectile railscasts-theme rg
+                rust-mode typst-ts-mode vertico vterm xclip)))
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.
