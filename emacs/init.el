@@ -466,9 +466,9 @@
      default))
  '(package-selected-packages
    '(cmake-mode consult dired-gitignore embark evil general
-                gruber-darker-theme hl-todo magit marginalia orderless
-                projectile railscasts-theme rg rust-mode typst-ts-mode
-                vertico vterm xclip)))
+                gruber-darker-theme hl-todo magit marginalia neocaml
+                orderless projectile railscasts-theme rg rust-mode
+                typst-ts-mode vertico vterm xclip)))
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.
