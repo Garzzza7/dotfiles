@@ -461,7 +461,8 @@
  ;; Your init file should contain only one such instance.
  ;; If there is more than one, they won't work right.
  '(custom-safe-themes
-   '("01a9797244146bbae39b18ef37e6f2ca5bebded90d9fe3a2f342a9e863aaa4fd"
+   '("a5752523b5a99e7294b9931b59ab04a50f6d3c6f5caca982e364f41ad9bfa096"
+     "01a9797244146bbae39b18ef37e6f2ca5bebded90d9fe3a2f342a9e863aaa4fd"
      "cdb5582f50c5414068bfa638604d1801d95ba53aab4e811e7c12362165c3bf4c"
      default))
  '(package-selected-packages
