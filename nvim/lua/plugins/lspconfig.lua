@@ -129,6 +129,7 @@ return {
                     },
                 },
                 mypy = {},
+                gersemi = {},
             }
 
             require ("mason").setup ()

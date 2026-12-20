@@ -32,7 +32,7 @@ return {
                     "ninja",
                     "nix",
                     "ocaml",
-                    "prolog",
+                    -- "prolog",
                     "python",
                     "query",
                     "requirements",

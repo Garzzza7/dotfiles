@@ -11,6 +11,10 @@ let g:polyglot_disabled = ['ftdetect']
 autocmd BufEnter,BufRead,BufNewFile *.m  set filetype=mercury
 autocmd BufEnter,BufRead,BufNewFile *.g4 set filetype=antlr4
 
+if has("autocmd")
+  au BufReadPost * if line("'\"") > 1 && line("'\"") <= line("$") | exe "normal! g'\"" | endif
+endif
+
 call plug#begin()
     " og
     " Plug 'eemed/sitruuna.vim'
