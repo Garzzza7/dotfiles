@@ -24,6 +24,7 @@ vim.api.nvim_create_autocmd ("GuiEnter", {
 })
 
 -- vim.cmd ("colorscheme gruber-darker")
-vim.cmd ("colorscheme railscasts")
+-- vim.cmd ("colorscheme railscasts")
+vim.cmd ("colorscheme thorn")
 -- vim.cmd ("colorscheme solarized8_high")
 vim.cmd ("set background=dark")

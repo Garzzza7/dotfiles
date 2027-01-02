@@ -420,4 +420,9 @@ return {
         lazy = false,
         priority = 1000,
     },
+    {
+        "jpwol/thorn.nvim",
+        lazy = false,
+        priority = 1000,
+    },
 }
